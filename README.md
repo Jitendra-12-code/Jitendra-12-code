@@ -29,5 +29,11 @@ I'm passionate about building responsive, user-friendly websites and learning mo
 - **Email:** jenasilu114@gmail.com
 
 ---
+### 💻 Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind,react,nodejs,express,mongodb,git,github,vscode" />
+</p>
+
 
 ⭐ Thanks for visiting my profile!
